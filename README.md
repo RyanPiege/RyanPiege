@@ -126,12 +126,6 @@ My focus is turning manual routines, legacy systems (ERP/SAP) and raw data into 
 
 ---
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RyanPiege&theme=github"/>
-
-<br><br>
-
 **Open to technical exchange and to complex automation and data projects.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:F8FAFC,100:0B5FD9&section=footer"/>
